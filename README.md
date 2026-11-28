@@ -16,6 +16,17 @@ An AI-assisted Hindi news bulletin toolkit for ten-story vertical videos: eviden
 - Optional locally installed MuseTalk; own presenter assets and approval required.
 - Model suggestions remain evidence to review, never automatic fact approval.
 
+## Cost-conscious by design
+
+**Built for low-cost reel production: free-tier AI routes where available, local rendering, and cached narration on matching reruns.**
+
+- Use authorized free-tier model routes subject to provider availability and quotas.
+- Render on your own machine instead of requiring a hosted render service.
+- Reuse matching voice audio after compatible edits instead of paying to synthesize the same narration again.
+- Keep paid model fallback disabled; an unavailable required route remains a blocker.
+
+Voice credits, local compute, electricity and optional services still contribute to cost. A paid assistant subscription, if used, is separate. Costs vary by narration length, retries, provider terms and hardware. An end-to-end “two reels under $1” result has not yet been measured. See [cost accounting and benchmark method](docs/COSTS.md).
+
 ## Start-to-finish workflow
 
 ![Complete production workflow](docs/images/workflow.png)
