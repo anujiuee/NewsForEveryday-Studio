@@ -1,0 +1,19 @@
+flowchart TD
+    A[Own assets / private config / dated bulletin] --> B[Collect bulletin leads]
+    B --> C[Operator verifies ten original events]
+    C --> D[Hindi stories and canonical narration]
+    D --> E[Symbolic images and silent preview]
+    E --> F{Human approves exact script and story hashes}
+    F -->|Revise| D
+    F -->|Approve| G[Sarvam segment audio and timing]
+    G --> H[Own presenter / trained MuseTalk lip-sync]
+    H --> I[FFmpeg render and Devanagari captions]
+    I --> J{Automated QA}
+    J -->|Fail| D
+    J -->|Pass / pending human review| K[Review package]
+    K --> L{Actual listening / phone / facts / lip-sync review}
+    L -->|Issues| D
+    L -->|Pass| M[Final reviewable package]
+    M --> N[Separate publication decision; no uploader bundled]
+    C -->|Story shortfall| O[Stop; do not backfill older news]
+    H -->|Missing runtime / failed inference| P[Stop and record integration failure]

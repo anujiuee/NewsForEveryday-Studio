@@ -1,5 +1,7 @@
 # News for Everyday · Studio
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) ![Status: experimental](https://img.shields.io/badge/Status-experimental-orange.svg)
+
 An AI-assisted Hindi news bulletin toolkit for ten-story vertical videos: evidence collection, script approval, Sarvam narration, optional presenter lip-sync, captions, rendering and review packaging.
 
 **Status:** experimental, operator-assisted software. Story verification and editorial decisions need an operator or a separately connected assistant. GPU lip-sync and a complete end-to-end release require validation on your installation. Publication is disabled; no scheduler or automatic upload is provided.
@@ -13,6 +15,26 @@ An AI-assisted Hindi news bulletin toolkit for ten-story vertical videos: eviden
 - RAQM-shaped Devanagari captions, transition sound tools and review packages.
 - Optional locally installed MuseTalk; own presenter assets and approval required.
 - Model suggestions remain evidence to review, never automatic fact approval.
+
+## Start-to-finish workflow
+
+![Complete production workflow](docs/images/workflow.png)
+
+![System components and output artifacts](docs/images/architecture.png)
+
+Read the [complete workflow walkthrough](docs/WORKFLOW.md) for every stage, review gate, output and failure path. Editable [Mermaid source](docs/workflow.mmd) and SVG versions are included; these are architecture diagrams, not screenshots or evidence of a completed production run.
+
+## Documentation
+
+| Guide | What you will find |
+| --- | --- |
+| [Setup](docs/SETUP.md) | Dependencies, private configuration and external integrations |
+| [Workflow](docs/WORKFLOW.md) | Input-to-output sequence, failure paths and diagrams |
+| [Agent roles](docs/AGENTS.md) | Responsibilities, tools and handoffs |
+| [Troubleshooting](docs/TROUBLESHOOTING.md) | Common setup failures and next steps |
+| [Review and validation](docs/QUALITY_REVIEW.md) | What was checked and what still needs live validation |
+| [Security](SECURITY.md) | Secret handling and private runtime state |
+| [Contributing](CONTRIBUTING.md) | Development and offline checks |
 
 ## Quick start
 
