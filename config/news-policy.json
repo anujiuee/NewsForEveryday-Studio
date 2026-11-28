@@ -1,0 +1,105 @@
+{
+  "project": "News for Everyday",
+  "language": "hi-IN",
+  "news": {
+    "story_count": 10,
+    "window_hours": 24,
+    "source_url": "https://www.aajtak.in/programmes/100-shahar-100-khabar",
+    "original_event_timestamp_required": true,
+    "verify_primary_sources": true,
+    "original_summaries": true,
+    "no_footage_reuse_without_rights": true,
+    "deduplicate": true,
+    "shortfall": "BLOCKED, request user decision; never backfill older news"
+  },
+  "voice": {
+    "provider": "sarvam",
+    "model": "bulbul:v4-flash",
+    "speaker": "chandrika_en_stories",
+    "credential_env": "SARVAM_API_KEY",
+    "credential_file": "state/secrets/sarvam.key",
+    "reuse_matching_audio": true,
+    "pre_voice_review_required": true,
+    "display_name": "Chandrika"
+  },
+  "lip_sync": {
+    "engine": "MuseTalk",
+    "version": "1.5",
+    "local": true,
+    "preview_approval_required": true,
+    "precision": "float32",
+    "batch_size": 1
+  },
+  "routing": {
+    "editorial_creative_review": "existing authorized FreeLLM free-provider routes",
+    "paid_fallback": false,
+    "local_qwen_requires_user_selection": true,
+    "independent_review": true
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "news_fraction": 0.7,
+    "presenter_fraction": 0.3,
+    "target_duration_seconds": 80,
+    "maximum_duration_seconds_exclusive": 90,
+    "safe_area_review_required": true,
+    "on_screen_ai_tag": false,
+    "style": "TV-news Top-10: animated opener, numbered stinger between stories, scrolling headline ticker, channel lower-third"
+  },
+  "audio": {
+    "transition_after_each_story": true,
+    "sfx": "assets/sfx/top10-whoosh.wav",
+    "sensitive_story_treatment": "subdued, subject to review",
+    "sfx_transition": "assets/sfx/top10-whoosh.wav",
+    "sfx_opener": "assets/sfx/top10-open.wav"
+  },
+  "publication": {
+    "enabled": false,
+    "user_approval_per_reel": true,
+    "schedule_authorized": false,
+    "old_project_authorization_imported": false,
+    "ai_content_disclosure_required": true,
+    "ai_disclosure_channels": [
+      "YouTube altered/synthetic content setting at upload",
+      "Instagram AI label",
+      "profile bio",
+      "video description"
+    ]
+  },
+  "approvals": {
+    "setup_approved": false,
+    "branding_upload": false,
+    "presenter_identity": false,
+    "first_sample": false,
+    "youtube_creation_and_terms": false
+  },
+  "qa": {
+    "inherit_reference_quality_thresholds": true,
+    "no_hard_failure_waiver": true,
+    "lip_sync_review_required": true,
+    "full_decode_required": true,
+    "complete_media_review_required": true
+  },
+  "quality": {
+    "overall_strictly_above": 9,
+    "category_minimum": 8.5,
+    "weights_percent": {
+      "factual_accuracy": 20,
+      "viewer_usefulness": 15,
+      "hook_and_payoff": 20,
+      "story_and_pacing": 15,
+      "voice_and_audio": 10,
+      "visual_and_mobile_readability": 15,
+      "packaging_alignment": 5
+    },
+    "no_hard_failure_waiver": true
+  },
+  "captions": {
+    "canonical": "narration.txt",
+    "require_complete_burned_captions": true,
+    "timing_must_support_hindi": true,
+    "english_only_asr_for_hindi": false
+  }
+}

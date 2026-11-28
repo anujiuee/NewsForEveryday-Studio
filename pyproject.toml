@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "newsforeveryday-studio"
+version = "0.1.0"
+description = "Evidence-first AI-assisted vertical video production tools"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["Pillow>=10,<13", "numpy>=1.26,<3", "scipy>=1.11,<2", "opencv-python-headless>=4.8,<5"]
+
+[tool.setuptools]
+packages = []
+
+[project.optional-dependencies]
+asr = ["faster-whisper>=1,<2"]

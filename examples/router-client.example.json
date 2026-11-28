@@ -1,0 +1,5 @@
+{
+  "baseURL": "http://127.0.0.1:3001/v1",
+  "model": "auto:reelstudio",
+  "apiKey": "REPLACE_WITH_YOUR_LOCAL_ROUTER_KEY"
+}
