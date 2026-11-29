@@ -10,7 +10,7 @@ flowchart TD
   D --> E[Generate symbolic artwork and silent preview]
   E --> F[Operator approves exact script hashes]
   F --> G[Sarvam voice and segment timing]
-  G --> H[Own presenter / optional MuseTalk]
+  G --> H[Own presenter / MuseTalk with calibration]
   H --> I[Render and automated QA]
   I --> J[Human listening, phone, lip-sync and fact review]
   J --> K[Review package / separate publication decision]
@@ -18,17 +18,17 @@ flowchart TD
 
 | Responsibility | Implementation | Output |
 | --- | --- | --- |
-| Lead collector / scout | `news_discovery.py`, optional FreeLLM suggestions | Retrieved bulletin evidence and candidate stories |
+| Lead collector / scout | `news_collect.py`, optional `news_discovery.py` router suggestions | Retrieved bulletin evidence and candidate stories |
 | Fact checker | Operator/assistant verifies primary evidence | Event timestamps, quotes and sources |
 | Hindi editor | Operator/assistant authors ten concise stories | `stories.json`, canonical narration |
 | Visual producer | `story_images.py`, local ComfyUI | Symbolic artwork, never claimed as authentic footage |
 | Script approver | `approve_script.py`, explicit human action | Script/story hash approval |
 | Voice producer | `sarvam.py` | Cached per-segment WAV and receipts |
-| Presenter animator | `musetalk.py`, separately installed MuseTalk | Lip-sync video requiring review |
+| Presenter animator | `tools/face/`, separately installed MuseTalk and SyncNet | Lip-sync video requiring review |
 | Editor | `render_reel.py`, `run_bulletin.py` | Preview, master and changing captions |
 | QA reviewer | `qa_reel.py` plus human review | Automated findings and explicitly recorded human checks |
 | Packager | `package_reel.py` | Review bundle; no automatic publication |
 
 The router stores real attempts and enforces independent actual routes when used for review. The first-party transport, retrieval and private journal helpers live in `tools/lib/`. Source pages and generated suggestions cannot grant approval or establish an original event time.
 
-`cloud_lipsync.py` is a historical CPU animation helper despite its name; it is not a hosted AI service. Its original portrait and measured landmarks are excluded. The default pipeline in this public distribution selects MuseTalk and never silently falls back to that portrait-specific helper. Adapt and validate your own landmarks before explicitly choosing it.
+`cloud_lipsync.py` is a historical CPU animation helper despite its name; it is not a hosted AI service. Its original portrait and measured landmarks are excluded. The daily runner calibrates with MuseTalk and SyncNet. The standalone historical helper requires custom landmarks for your portrait.

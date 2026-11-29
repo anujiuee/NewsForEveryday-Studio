@@ -10,7 +10,122 @@
     "original_summaries": true,
     "no_footage_reuse_without_rights": true,
     "deduplicate": true,
-    "shortfall": "BLOCKED, request user decision; never backfill older news"
+    "shortfall": "BLOCKED; report the verified count; never backfill",
+    "discovery": {
+      "method": "Collect up to ten leads per enabled feed in parallel, merge the same event across languages, then rank verified events inside the frozen 24-hour window.",
+      "per_source_top_n": 10,
+      "final_count": 10,
+      "sources": [
+        {
+          "id": "jionews",
+          "name": "JioNews Summary",
+          "url": "https://jionews.com/summary/",
+          "enabled": true,
+          "language": "en/hi",
+          "how_to_read": "Card feed; each card shows time ('few minutes ago') and original publisher ('by The Times of India'). Scroll to load more. Skip astrology, horoscope, ads, sponsored and pure lifestyle cards.",
+          "take": "first 10 eligible news cards in feed order",
+          "note": "Chronological JavaScript feed. Use Playwright and the installed Chrome, or import timestamped captures."
+        },
+        {
+          "id": "inshorts",
+          "name": "Inshorts",
+          "url": "https://inshorts.com/en/read",
+          "enabled": true,
+          "language": "en",
+          "how_to_read": "Read the timestamp and publisher on each story card. Scroll to load more.",
+          "take": "first 10 eligible news cards in feed order",
+          "note": "Server page holds about 8 stories; the collector pages through the site's own load-more call to reach 10."
+        },
+        {
+          "id": "aajtak_100",
+          "name": "Aaj Tak top stories (homepage)",
+          "url": "https://www.aajtak.in/",
+          "fallback_url": "https://www.aajtak.in/india/news",
+          "enabled": true,
+          "language": "hi",
+          "how_to_read": "Homepage ItemList = editors' ranked top stories with exact article timestamps. Skip lifestyle, auto, technology listicles, literature, religion, utility, photo and video segments. The 100 शहर 100 खबर bulletin (https://www.aajtak.in/programmes/100-shahar-100-khabar) is a video bulletin without per-story items: use it only as a cross-check.",
+          "take": "10 most prominent distinct stories"
+        },
+        {
+          "id": "timesnow_live",
+          "name": "Times Now Navbharat daily live blog (optional 4th)",
+          "url": "https://www.timesnowhindi.com/india",
+          "enabled": false,
+          "language": "hi",
+          "how_to_read": "Today's 'aaj ki taza khabar' live blog; entries have exact IST timestamps.",
+          "take": "10 most prominent distinct entries"
+        }
+      ],
+      "eligibility": [
+        "Event happened inside the exact rolling 24 h window (event time, not just page time)",
+        "Hard news only: no horoscope, ads, sponsored, celebrity gossip without public interest, or rumours",
+        "Must be confirmable by at least 2 independent publishers (see verification)",
+        "Original Hindi summary only; never copy text, photos, footage or music from any source"
+      ],
+      "merge": "Group leads about the same event across languages. Keep distinct verified developments as separate event keys.",
+      "ranking": {
+        "goal": "Prioritize facts that matter to Indian Hindi viewers and can be explained and shared in one line.",
+        "score_out_of": 100,
+        "weights": {
+          "cross_source_coverage": 12,
+          "impact_on_common_people": 27,
+          "curiosity_and_emotional_hook": 20,
+          "relevance_to_indian_hindi_audience": 17,
+          "freshness": 10,
+          "shareability_and_visual_potential": 12,
+          "feed_rank_position": 2
+        },
+        "scale_notes": {
+          "cross_source_coverage": "Deduplicated credited publisher names across discovery feeds. These are coverage signals. The source evidence is checked separately.",
+          "impact_on_common_people": "money, prices, jobs, exams, safety, travel, weather, health score high",
+          "curiosity_and_emotional_hook": "Specific, verified change, number, deadline or immediate consequence. No unsupported promises or shock framing.",
+          "relevance_to_indian_hindi_audience": "India and Hindi-belt first; world news only if it affects India or is globally huge",
+          "freshness": "Exact verified event time within the frozen window.",
+          "shareability_and_visual_potential": "One factual Hindi line people can retell, with a clear consequence or action and a relevant visual.",
+          "feed_rank_position": "Best position across discovery feeds. Some are chronological, so placement carries little weight."
+        },
+        "tie_breakers": [
+          "higher cross_source_coverage",
+          "more recent event time",
+          "higher impact_on_common_people"
+        ],
+        "mix_rules": {
+          "max_politics": 3,
+          "max_international": 2,
+          "max_same_state": 2,
+          "aim_for_at_least_one_each": [
+            "sports",
+            "business/money",
+            "tech/science or entertainment"
+          ],
+          "sensitive_stories": "Crime, death and disaster require public importance and subdued treatment. Sensitive stories never lead. Avoid graphic detail."
+        },
+        "order_in_reel": "Highest score first, except keep any sensitive story out of the #1 slot; end on a lighter or positive story when possible."
+      },
+      "verification": {
+        "min_independent_publishers": 2,
+        "preferred_confirmers": [
+          "Official: PIB, ministry/state govt sites, courts, railways, police official handles",
+          "Publishers credited on the cards (Reuters, The Times of India, PTI/ANI copy, etc.) opened at their own article",
+          "Major outlets: Amar Ujala, Dainik Bhaskar, NDTV India, The Hindu, The Indian Express, Hindustan Times, Times Now Navbharat"
+        ],
+        "aggregator_note": "JioNews and Inshorts are aggregators: use them to FIND stories, then confirm with the original publisher named on the card plus one more independent publisher.",
+        "record_in_stories_json": [
+          "exact event time and primary timestamp quote",
+          "two original source URLs and saved evidence",
+          "optional rank score and score breakdown"
+        ]
+      },
+      "output": {
+        "candidates_file": "reels/<date>/candidates.json (lead cards, grouped IDs and any feed errors)",
+        "ranking_file": "reels/<date>/ranking.json and ranking.md (ten verified events and up to five verified reserves)",
+        "selection_file": "reels/<date>/stories.json (verified final ten in reel order)",
+        "show_user": "Show the verified order and reserves before script approval and voice generation."
+      },
+      "shortfall": "If fewer than 10 eligible, verified stories exist in the window: report the shortfall and ask the user; never backfill older news",
+      "collector": "tools/news_collect.py (collect -> editorial.json -> rank)"
+    },
+    "sources_per_story": 2
   },
   "voice": {
     "provider": "sarvam",
@@ -20,7 +135,8 @@
     "credential_file": "state/secrets/sarvam.key",
     "reuse_matching_audio": true,
     "pre_voice_review_required": true,
-    "display_name": "Chandrika"
+    "display_name": "Chandrika",
+    "pace": 1.0
   },
   "lip_sync": {
     "engine": "MuseTalk",
@@ -28,32 +144,40 @@
     "local": true,
     "preview_approval_required": true,
     "precision": "float32",
-    "batch_size": 1
+    "batch_size": 1,
+    "conditioning_shift_frames": 0,
+    "calibration_seconds": 8
   },
   "routing": {
     "editorial_creative_review": "existing authorized FreeLLM free-provider routes",
     "paid_fallback": false,
     "local_qwen_requires_user_selection": true,
-    "independent_review": true
+    "independent_review": true,
+    "local_editor": {
+      "model": "qwen3:4b"
+    }
   },
   "video": {
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "news_fraction": 0.7,
-    "presenter_fraction": 0.3,
-    "target_duration_seconds": 80,
-    "maximum_duration_seconds_exclusive": 90,
+    "news_fraction": 0.55,
+    "presenter_fraction": 0.45,
+    "target_duration_seconds": 115,
+    "maximum_duration_seconds_exclusive": 120,
     "safe_area_review_required": true,
     "on_screen_ai_tag": false,
-    "style": "TV-news Top-10: animated opener, numbered stinger between stories, scrolling headline ticker, channel lower-third"
+    "style": "Clean title, soft transitions, full-bleed moving story cards and below-waist presenter",
+    "minimum_duration_seconds": 110,
+    "master_crf": 18
   },
   "audio": {
     "transition_after_each_story": true,
     "sfx": "assets/sfx/top10-whoosh.wav",
     "sensitive_story_treatment": "subdued, subject to review",
     "sfx_transition": "assets/sfx/top10-whoosh.wav",
-    "sfx_opener": "assets/sfx/top10-open.wav"
+    "sfx_opener": "assets/sfx/top10-open.wav",
+    "master_kbps": 192
   },
   "publication": {
     "enabled": false,
@@ -80,7 +204,9 @@
     "no_hard_failure_waiver": true,
     "lip_sync_review_required": true,
     "full_decode_required": true,
-    "complete_media_review_required": true
+    "complete_media_review_required": true,
+    "lip_sync_max_local_offset_ms": 40,
+    "lip_sync_min_confidence": 3.0
   },
   "quality": {
     "overall_strictly_above": 9,
@@ -101,5 +227,11 @@
     "require_complete_burned_captions": true,
     "timing_must_support_hindi": true,
     "english_only_asr_for_hindi": false
+  },
+  "presenter": {
+    "portrait": "presenter/previews/presenter-05.png",
+    "reel_crop": null,
+    "thumbnail_crop": null,
+    "motion_crop": null
   }
 }

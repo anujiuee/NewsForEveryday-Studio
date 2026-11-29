@@ -15,7 +15,7 @@ def main():
     except ImportError: raqm=False
     checks={'python_syntax_errors':syntax,'ffmpeg':bool(shutil.which('ffmpeg')),'ffprobe':bool(shutil.which('ffprobe')),
       'pillow_raqm':raqm,'sarvam_credential_present':bool(os.environ.get('SARVAM_API_KEY')) or (ROOT/'state/secrets/sarvam.key').is_file(),
-      'presenter_present':(ROOT/'presenter/previews/presenter-05.png').is_file(),
+      'presenter_present':(ROOT / policy['presenter']['portrait']).is_file(),
       'presenter_approved':policy['approvals']['presenter_identity'],
       'sfx_present':(ROOT/policy['audio']['sfx']).is_file(),
       'musetalk_source_present':(ROOT/'vendor/MuseTalk').is_dir(),
