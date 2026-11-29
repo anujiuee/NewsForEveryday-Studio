@@ -23,4 +23,4 @@ No paid speech, live model generation, full production render, GPU inference or 
 
 ## Offline results
 
-Editable Python package installation succeeded. All 8 existing news freshness tests passed; entrypoint help and repository structure checks passed. No live bulletin production was attempted.
+Editable Python package installation succeeded. All 23 offline tests passed, including freshness, script and evidence validation, calibration review binding and QA reuse. A synthetic 9:16 master and cover exercised all eight expected proof images. Full GPU inference, final media QA and real platform playback remain installation checks.

@@ -4,16 +4,14 @@ This is an operator-assisted pipeline, not an autonomous multi-agent newsroom. T
 
 ```mermaid
 flowchart TD
-  A[Create dated bulletin and exact window] --> B[Collect bulletin leads]
-  B --> C[Research ten distinct stories against primary evidence]
-  C --> D[Write Hindi narration and story metadata]
-  D --> E[Generate symbolic artwork and silent preview]
-  E --> F[Operator approves exact script hashes]
-  F --> G[Sarvam voice and segment timing]
-  G --> H[Own presenter / MuseTalk with calibration]
-  H --> I[Render and automated QA]
-  I --> J[Human listening, phone, lip-sync and fact review]
-  J --> K[Review package / separate publication decision]
+  A["Freeze the edition window and collect leads"] --> B["Editor verifies ten events and writes the Hindi script"]
+  B --> C["Prepare story posters and motion clips"]
+  C --> D["Operator approves the exact script and stories"]
+  D --> E["Reuse or acquire narration and check duration"]
+  E --> F["Measure and review the short lip-sync clip"]
+  F --> G["Render portrait master and run automated QA"]
+  G --> H["Package media and create crop proofs"]
+  H --> I["Human review and final package"]
 ```
 
 | Responsibility | Implementation | Output |

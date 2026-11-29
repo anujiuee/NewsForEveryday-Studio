@@ -3,36 +3,36 @@
 <text x="54" y="117" font-family="DejaVu Sans,sans-serif" font-size="42" font-weight="700" fill="#152238">What each layer contributes</text>
 <text x="54" y="160" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#52647A">Configuration stays private. Editable source, generated media and evidence have different roles.</text>
 <rect x="54" y="235" width="302" height="280" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
-<text x="74" y="279" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#2563EB">01  INPUTS</text>
-<text x="74" y="331" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Dated stories.json</text>
-<text x="74" y="374" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Original-event evidence</text>
-<text x="74" y="417" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Private Sarvam config</text>
-<text x="74" y="460" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Own approved presenter</text>
+<text x="74" y="279" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#2563EB">EDITION INPUTS</text>
+<text x="74" y="331" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Frozen 24-hour window</text>
+<text x="74" y="374" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Source snapshots and hashes</text>
+<text x="74" y="417" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Story posters and motion</text>
+<text x="74" y="460" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Approved presenter portrait</text>
 <path d="M361,375 L391,375" stroke="#52647A" stroke-width="3"/><polygon points="391,375 381.0950818741206,379.78462087522354 381.0950818741206,370.21537912477646" fill="#52647A"/>
 <rect x="400" y="235" width="302" height="280" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
-<text x="420" y="279" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#2563EB">02  EDITORIAL</text>
-<text x="420" y="331" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Lead collector + router</text>
-<text x="420" y="374" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Primary-source verification</text>
-<text x="420" y="417" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Hindi narration authoring</text>
-<text x="420" y="460" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Human script approval</text>
+<text x="420" y="279" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#2563EB">EDITORIAL</text>
+<text x="420" y="331" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Feed collector or router</text>
+<text x="420" y="374" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Independent corroboration</text>
+<text x="420" y="417" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Canonical Hindi narration</text>
+<text x="420" y="460" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Hash-bound script approval</text>
 <path d="M707,375 L737,375" stroke="#52647A" stroke-width="3"/><polygon points="737,375 727.0950818741205,379.78462087522354 727.0950818741205,370.21537912477646" fill="#52647A"/>
 <rect x="746" y="235" width="302" height="280" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
-<text x="766" y="279" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#2563EB">03  PRODUCTION</text>
-<text x="766" y="331" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Sarvam segment audio</text>
-<text x="766" y="374" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Optional MuseTalk runtime</text>
-<text x="766" y="417" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Pillow + RAQM captions</text>
-<text x="766" y="460" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">FFmpeg video composition</text>
+<text x="766" y="279" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#2563EB">MEDIA TOOLS</text>
+<text x="766" y="331" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Sarvam takes + shared outro</text>
+<text x="766" y="374" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">MuseTalk + SyncNet</text>
+<text x="766" y="417" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Pillow + RAQM Hindi text</text>
+<text x="766" y="460" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">FFmpeg portrait composition</text>
 <path d="M1053,375 L1083,375" stroke="#52647A" stroke-width="3"/><polygon points="1083,375 1073.0950818741205,379.78462087522354 1073.0950818741205,370.21537912477646" fill="#52647A"/>
 <rect x="1092" y="235" width="302" height="280" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
-<text x="1112" y="279" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#2563EB">04  DELIVERY</text>
-<text x="1112" y="331" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">video_master.mp4</text>
-<text x="1112" y="374" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Cover + platform copy</text>
-<text x="1112" y="417" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">QA and review evidence</text>
-<text x="1112" y="460" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Review-only package</text>
+<text x="1112" y="279" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#2563EB">REVIEW OUTPUT</text>
+<text x="1112" y="331" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Master and subtitles</text>
+<text x="1112" y="374" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Cover and platform copy</text>
+<text x="1112" y="417" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Sync, QA and crop proofs</text>
+<text x="1112" y="460" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#152238">Package manifest</text>
 <rect x="54" y="578" width="1332" height="88" rx="16" fill="#E0E7FF" stroke="#E0E7FF" stroke-width="2"/>
-<text x="78" y="612" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#2563EB">EVIDENCE</text>
-<text x="78" y="646" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#152238">Actual retrievals + artifact hashes + honest review results. Never manufacture approvals.</text>
+<text x="78" y="612" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#2563EB">REVIEW EVIDENCE</text>
+<text x="78" y="646" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#152238">Story evidence, narration, sync and export hashes identify the files being reviewed.</text>
 <rect x="54" y="702" width="1332" height="88" rx="16" fill="#FEF3C7" stroke="#FEF3C7" stroke-width="2"/>
-<text x="78" y="736" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#B45309">RELEASE BOUNDARY</text>
-<text x="78" y="769" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#152238">No automatic upload or scheduler. Human QA and publication decisions remain separate.</text>
+<text x="78" y="736" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#B45309">PLATFORM HANDOFF</text>
+<text x="78" y="769" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#152238">The studio packages files for local review. Any upload uses a separate operator workflow.</text>
 </svg>

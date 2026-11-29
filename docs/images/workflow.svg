@@ -1,71 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="950" viewBox="0 0 1440 950" role="img"><title>Production workflow documentation</title><rect width="100%" height="100%" fill="#F1F5F9"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1210" viewBox="0 0 1440 1210" role="img"><title>Production workflow documentation</title><rect width="100%" height="100%" fill="#F1F5F9"/>
 <text x="54" y="51" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#2563EB">NEWS FOR EVERYDAY</text>
-<text x="54" y="114" font-family="DejaVu Sans,sans-serif" font-size="42" font-weight="700" fill="#152238">From brief to reviewable video</text>
-<text x="54" y="159" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="400" fill="#52647A">Follow the arrows. Reviews are gates; a failed gate stops progress.</text>
-<rect x="54" y="225" width="302" height="235" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
-<rect x="72" y="243" width="42" height="36" rx="16" fill="#2563EB" stroke="#2563EB" stroke-width="2"/>
-<text x="83" y="266" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">1</text>
-<text x="72" y="316" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Create bulletin</text>
-<text x="72" y="353" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#2563EB">Operator + CLI</text>
-<text x="72" y="397" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Date and fixed 24-hour window</text>
-<text x="72" y="426" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Private voice + asset setup</text>
-<rect x="400" y="225" width="302" height="235" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
-<rect x="418" y="243" width="42" height="36" rx="16" fill="#2563EB" stroke="#2563EB" stroke-width="2"/>
-<text x="429" y="266" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">2</text>
-<text x="418" y="316" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Discover + verify</text>
-<text x="418" y="353" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#2563EB">Scout / human editor</text>
-<text x="418" y="397" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Collect bulletin leads</text>
-<text x="418" y="426" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Verify 10 original events</text>
-<rect x="746" y="225" width="302" height="235" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
-<rect x="764" y="243" width="42" height="36" rx="16" fill="#2563EB" stroke="#2563EB" stroke-width="2"/>
-<text x="775" y="266" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">3</text>
-<text x="764" y="316" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Write + preview</text>
-<text x="764" y="353" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#2563EB">Editor + local tools</text>
-<text x="764" y="397" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Hindi script + symbolic art</text>
-<text x="764" y="426" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Silent preview for inspection</text>
-<rect x="1092" y="225" width="302" height="235" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
-<rect x="1110" y="243" width="42" height="36" rx="16" fill="#B45309" stroke="#B45309" stroke-width="2"/>
-<text x="1121" y="266" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">4</text>
-<text x="1110" y="316" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Approve exact script</text>
-<text x="1110" y="353" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#B45309">Human gate</text>
-<text x="1110" y="397" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Review the script and stories</text>
-<text x="1110" y="426" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Approval binds both hashes</text>
-<rect x="1092" y="530" width="302" height="235" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
-<rect x="1110" y="548" width="42" height="36" rx="16" fill="#2563EB" stroke="#2563EB" stroke-width="2"/>
-<text x="1121" y="571" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">5</text>
-<text x="1110" y="621" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Voice + timing</text>
-<text x="1110" y="658" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#2563EB">Sarvam + local tools</text>
-<text x="1110" y="702" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Reuse matching segment audio</text>
-<text x="1110" y="731" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Build narration and captions</text>
-<rect x="746" y="530" width="302" height="235" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
-<rect x="764" y="548" width="42" height="36" rx="16" fill="#2563EB" stroke="#2563EB" stroke-width="2"/>
-<text x="775" y="571" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">6</text>
-<text x="764" y="621" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Presenter + render</text>
-<text x="764" y="658" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#2563EB">MuseTalk + FFmpeg</text>
-<text x="764" y="702" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Own approved portrait</text>
-<text x="764" y="731" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">70/30 vertical composition</text>
-<rect x="400" y="530" width="302" height="235" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
-<rect x="418" y="548" width="42" height="36" rx="16" fill="#B45309" stroke="#B45309" stroke-width="2"/>
-<text x="429" y="571" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">7</text>
-<text x="418" y="621" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Automated + human QA</text>
-<text x="418" y="658" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#B45309">Review gate</text>
-<text x="418" y="702" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Decode, captions and timing</text>
-<text x="418" y="731" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Listening, phone and facts</text>
-<rect x="54" y="530" width="302" height="235" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
-<rect x="72" y="548" width="42" height="36" rx="16" fill="#047857" stroke="#047857" stroke-width="2"/>
-<text x="83" y="571" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">8</text>
-<text x="72" y="621" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Review package</text>
-<text x="72" y="658" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#047857">Output / publication disabled</text>
-<text x="72" y="702" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Master, cover and evidence</text>
-<text x="72" y="731" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Separate publication decision</text>
-<path d="M356,340 L392,340" stroke="#52647A" stroke-width="3"/><polygon points="392,340 382.0950818741206,344.78462087522354 382.0950818741206,335.21537912477646" fill="#52647A"/>
-<path d="M702,340 L738,340" stroke="#52647A" stroke-width="3"/><polygon points="738,340 728.0950818741205,344.78462087522354 728.0950818741205,335.21537912477646" fill="#52647A"/>
-<path d="M1048,340 L1084,340" stroke="#52647A" stroke-width="3"/><polygon points="1084,340 1074.0950818741205,344.78462087522354 1074.0950818741205,335.21537912477646" fill="#52647A"/>
-<path d="M1243,465 L1243,520" stroke="#52647A" stroke-width="3"/><polygon points="1243,520 1238.2153791247765,510.0950818741206 1247.7846208752235,510.0950818741206" fill="#52647A"/>
-<path d="M1088,645 L1056,645" stroke="#52647A" stroke-width="3"/><polygon points="1056,645 1065.9049181258795,640.2153791247765 1065.9049181258795,649.7846208752235" fill="#52647A"/>
-<path d="M742,645 L710,645" stroke="#52647A" stroke-width="3"/><polygon points="710,645 719.9049181258795,640.2153791247765 719.9049181258795,649.7846208752235" fill="#52647A"/>
-<path d="M396,645 L364,645" stroke="#52647A" stroke-width="3"/><polygon points="364,645 373.9049181258794,640.2153791247765 373.9049181258794,649.7846208752235" fill="#52647A"/>
-<rect x="54" y="820" width="1332" height="80" rx="16" fill="#E2E8F0" stroke="#E2E8F0" stroke-width="2"/>
-<text x="78" y="855" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#152238">If a required check fails: preserve evidence, repair the changed inputs, then re-review.</text>
-<text x="78" y="885" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#52647A">Unavailable provider or tool = a recorded blocker. A diagram does not establish production success.</text>
+<text x="54" y="114" font-family="DejaVu Sans,sans-serif" font-size="42" font-weight="700" fill="#152238">From news evidence to review</text>
+<text x="54" y="159" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="400" fill="#52647A">A ten-story Hindi bulletin with separate script, calibration and final media reviews.</text>
+<rect x="54" y="213" width="302" height="218" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
+<rect x="72" y="231" width="42" height="36" rx="16" fill="#2563EB" stroke="#2563EB" stroke-width="2"/>
+<text x="83" y="254" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">1</text>
+<text x="72" y="304" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Create today’s edition</text>
+<text x="72" y="337" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#2563EB">Operator + CLI</text>
+<text x="72" y="376" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Freeze the 24-hour window</text>
+<text x="72" y="404" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Create the evidence folders</text>
+<rect x="400" y="213" width="302" height="218" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
+<rect x="418" y="231" width="42" height="36" rx="16" fill="#2563EB" stroke="#2563EB" stroke-width="2"/>
+<text x="429" y="254" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">2</text>
+<text x="418" y="304" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Collect leads</text>
+<text x="418" y="337" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#2563EB">Collector or router</text>
+<text x="418" y="376" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Group related developments</text>
+<text x="418" y="404" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Keep leads for fact-checking</text>
+<rect x="746" y="213" width="302" height="218" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
+<rect x="764" y="231" width="42" height="36" rx="16" fill="#B45309" stroke="#B45309" stroke-width="2"/>
+<text x="775" y="254" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">3</text>
+<text x="764" y="304" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Verify ten events</text>
+<text x="764" y="337" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#B45309">Human editor</text>
+<text x="764" y="376" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Primary + independent sources</text>
+<text x="764" y="404" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Save exact event-time evidence</text>
+<rect x="1092" y="213" width="302" height="218" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
+<rect x="1110" y="231" width="42" height="36" rx="16" fill="#2563EB" stroke="#2563EB" stroke-width="2"/>
+<text x="1121" y="254" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">4</text>
+<text x="1110" y="304" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Write + prepare visuals</text>
+<text x="1110" y="337" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#2563EB">Editor + artwork tools</text>
+<text x="1110" y="376" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Hindi narration and story art</text>
+<text x="1110" y="404" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Supply posters and motion clips</text>
+<rect x="1092" y="498" width="302" height="218" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
+<rect x="1110" y="516" width="42" height="36" rx="16" fill="#B45309" stroke="#B45309" stroke-width="2"/>
+<text x="1121" y="539" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">5</text>
+<text x="1110" y="589" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Approve exact script</text>
+<text x="1110" y="622" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#B45309">Human script gate</text>
+<text x="1110" y="661" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Read the canonical narration</text>
+<text x="1110" y="689" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Bind the approval to file hashes</text>
+<rect x="746" y="498" width="302" height="218" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
+<rect x="764" y="516" width="42" height="36" rx="16" fill="#2563EB" stroke="#2563EB" stroke-width="2"/>
+<text x="775" y="539" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">6</text>
+<text x="764" y="589" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Prepare narration</text>
+<text x="764" y="622" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#2563EB">Sarvam + preflight</text>
+<text x="764" y="661" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Reuse audio and closing take</text>
+<text x="764" y="689" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Check layout and full timing</text>
+<rect x="400" y="498" width="302" height="218" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
+<rect x="418" y="516" width="42" height="36" rx="16" fill="#B45309" stroke="#B45309" stroke-width="2"/>
+<text x="429" y="539" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">7</text>
+<text x="418" y="589" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Calibrate lip-sync</text>
+<text x="418" y="622" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#B45309">MuseTalk + SyncNet</text>
+<text x="418" y="661" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Measure a short speech clip</text>
+<text x="418" y="689" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Review that clip with sound</text>
+<rect x="54" y="498" width="302" height="218" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
+<rect x="72" y="516" width="42" height="36" rx="16" fill="#2563EB" stroke="#2563EB" stroke-width="2"/>
+<text x="83" y="539" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">8</text>
+<text x="72" y="589" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Render portrait master</text>
+<text x="72" y="622" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#2563EB">FFmpeg + Pillow</text>
+<text x="72" y="661" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">1080 × 1920, 55/45 layout</text>
+<text x="72" y="689" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Optional shared closing art</text>
+<rect x="54" y="783" width="302" height="218" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
+<rect x="72" y="801" width="42" height="36" rx="16" fill="#B45309" stroke="#B45309" stroke-width="2"/>
+<text x="83" y="824" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">9</text>
+<text x="72" y="874" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Check the export</text>
+<text x="72" y="907" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#B45309">Automated QA</text>
+<text x="72" y="946" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Decode, geometry and captions</text>
+<text x="72" y="974" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Audit sync across the master</text>
+<rect x="400" y="783" width="302" height="218" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
+<rect x="418" y="801" width="42" height="36" rx="16" fill="#2563EB" stroke="#2563EB" stroke-width="2"/>
+<text x="424" y="824" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">10</text>
+<text x="418" y="874" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Create review package</text>
+<text x="418" y="907" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#2563EB">Packager + proof tool</text>
+<text x="418" y="946" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Opening, middle, ending frames</text>
+<text x="418" y="974" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Optional cover crop previews</text>
+<rect x="746" y="783" width="302" height="218" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
+<rect x="764" y="801" width="42" height="36" rx="16" fill="#B45309" stroke="#B45309" stroke-width="2"/>
+<text x="770" y="824" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">11</text>
+<text x="764" y="874" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Review the exact video</text>
+<text x="764" y="907" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#B45309">Human media gate</text>
+<text x="764" y="946" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Listen and check phone playback</text>
+<text x="764" y="974" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Verify lip-sync and facts</text>
+<rect x="1092" y="783" width="302" height="218" rx="16" fill="#FFFFFF" stroke="#D7E0EC" stroke-width="2"/>
+<rect x="1110" y="801" width="42" height="36" rx="16" fill="#047857" stroke="#047857" stroke-width="2"/>
+<text x="1116" y="824" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">12</text>
+<text x="1110" y="874" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#152238">Refresh final package</text>
+<text x="1110" y="907" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#047857">Package + review record</text>
+<text x="1110" y="946" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Bind files to review evidence</text>
+<text x="1110" y="974" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52647A">Publication stays manual</text>
+<path d="M361,322 L392,322" stroke="#52647A" stroke-width="3"/><polygon points="392,322 382.0950818741206,326.78462087522354 382.0950818741206,317.21537912477646" fill="#52647A"/>
+<path d="M707,322 L738,322" stroke="#52647A" stroke-width="3"/><polygon points="738,322 728.0950818741205,326.78462087522354 728.0950818741205,317.21537912477646" fill="#52647A"/>
+<path d="M1053,322 L1084,322" stroke="#52647A" stroke-width="3"/><polygon points="1084,322 1074.0950818741205,326.78462087522354 1074.0950818741205,317.21537912477646" fill="#52647A"/>
+<path d="M1243,436 L1243,488" stroke="#52647A" stroke-width="3"/><polygon points="1243,488 1238.2153791247765,478.0950818741206 1247.7846208752235,478.0950818741206" fill="#52647A"/>
+<path d="M1087,607 L1056,607" stroke="#52647A" stroke-width="3"/><polygon points="1056,607 1065.9049181258795,602.2153791247765 1065.9049181258795,611.7846208752235" fill="#52647A"/>
+<path d="M741,607 L710,607" stroke="#52647A" stroke-width="3"/><polygon points="710,607 719.9049181258795,602.2153791247765 719.9049181258795,611.7846208752235" fill="#52647A"/>
+<path d="M395,607 L364,607" stroke="#52647A" stroke-width="3"/><polygon points="364,607 373.9049181258794,602.2153791247765 373.9049181258794,611.7846208752235" fill="#52647A"/>
+<path d="M205,721 L205,773" stroke="#52647A" stroke-width="3"/><polygon points="205,773 200.21537912477646,763.0950818741205 209.78462087522354,763.0950818741205" fill="#52647A"/>
+<path d="M361,892 L392,892" stroke="#52647A" stroke-width="3"/><polygon points="392,892 382.0950818741206,896.7846208752235 382.0950818741206,887.2153791247765" fill="#52647A"/>
+<path d="M707,892 L738,892" stroke="#52647A" stroke-width="3"/><polygon points="738,892 728.0950818741205,896.7846208752235 728.0950818741205,887.2153791247765" fill="#52647A"/>
+<path d="M1053,892 L1084,892" stroke="#52647A" stroke-width="3"/><polygon points="1084,892 1074.0950818741205,896.7846208752235 1074.0950818741205,887.2153791247765" fill="#52647A"/>
+<rect x="54" y="1053" width="1332" height="112" rx="16" fill="#E2E8F0" stroke="#E2E8F0" stroke-width="2"/>
+<text x="78" y="1094" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#152238">A verified story shortfall, failed sync calibration or failed automated QA stops its stage.</text>
+<text x="78" y="1134" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#52647A">Local crop proofs support review. Check the framing again in the actual platform player.</text>
 </svg>

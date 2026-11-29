@@ -16,6 +16,7 @@
 - Broken Hindi text: verify Pillow RAQM support and a real Devanagari font.
 - Missing sounds: run `python tools/make_sfx.py`; it generates local procedural SFX without overwriting existing files.
 - Presenter missing: add your authorized image at the documented private path and explicitly approve its identity in policy.
-- MuseTalk import, weights or memory failure: use `python tools/musetalk.py check`; resolve the external runtime integration and test a short clip. The wrapper may require adaptation for your upstream revision.
-- No script approval: watch the preview, inspect the stories and follow the emitted approval command yourself. Approval is invalid after input edits.
+- GPU runtime, weights or import failure: check the MuseTalk, SyncNet and face model locations in [SETUP.md](SETUP.md), then re-run calibration on the saved narration.
+- Calibration fails its sync check: inspect the short clip and try a different verified speech passage with `calibrate --at SECONDS` or a one-frame timing adjustment with `--shift FRAMES`. Watch any changed clip with sound before recording review.
+- No script approval: run `validate`, review the canonical narration and story evidence, then record approval with `approve_script.py`.
 - Human QA remains pending: actually perform the checks before recording them. An automated pass cannot supply listening or phone-playback evidence.

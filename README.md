@@ -30,11 +30,11 @@ Voice credits, local compute, electricity and optional services still contribute
 
 ## Start-to-finish workflow
 
-![Complete production workflow](docs/images/workflow.png)
+![Twelve-step bulletin workflow with script, sync and media reviews](docs/images/workflow.png)
 
-![System components and output artifacts](docs/images/architecture.png)
+![Bulletin inputs, editorial tools, media tools and review outputs](docs/images/architecture.png)
 
-Read the [complete workflow walkthrough](docs/WORKFLOW.md) for every stage, review gate, output and failure path. Editable [Mermaid source](docs/workflow.mmd) and SVG versions are included; these are architecture diagrams, not screenshots or evidence of a completed production run.
+Read the [complete workflow walkthrough](docs/WORKFLOW.md) for every stage, review gate, output and failure path. The guide includes editable [Mermaid source](docs/workflow.mmd) and SVG diagrams.
 
 ## Documentation
 
@@ -81,12 +81,12 @@ Review the exact narration before approving it. Watch the calibration clip with 
 
 | Item | Required for | Configuration |
 | --- | --- | --- |
-| Sarvam key, supported model/speaker | Speech | `SARVAM_API_KEY`; voice settings in policy |
+| Sarvam key and supported model/speaker | API synthesis | `SARVAM_API_KEY`; voice settings in policy |
 | Local FreeLLM router | Assisted discovery | Private client and authorized route inventory |
 | ComfyUI installation/checkpoint | Symbolic story images | `COMFYUI_DIR` |
 | Own presenter image and approval | Presenter composition/lip-sync | `presenter/previews/presenter-05.png`, policy approval |
 | Fonts and generated SFX | Render | System fonts and `tools/make_sfx.py` |
-| MuseTalk source, weights and environment | Optional trained lip-sync | `vendor/MuseTalk`, `runtime/musetalk-env` |
+| MuseTalk, SyncNet and compatible GPU environment | Calibration and final lip-sync audit | [Runtime setup and model files](docs/SETUP.md#musetalk-and-portrait-motion) |
 
 See [agent responsibilities](docs/AGENTS.md), [setup and limitations](docs/SETUP.md), [security](SECURITY.md), [contributing](CONTRIBUTING.md) and [third-party terms](THIRD_PARTY_NOTICES.md).
 

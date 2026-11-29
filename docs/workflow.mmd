@@ -1,19 +1,20 @@
 flowchart TD
-    A[Own assets / private config / dated bulletin] --> B[Collect bulletin leads]
-    B --> C[Operator verifies ten original events]
-    C --> D[Hindi stories and canonical narration]
-    D --> E[Symbolic images and silent preview]
-    E --> F{Human approves exact script and story hashes}
+    A["Initialize today’s edition and freeze the 24-hour window"] --> B["Collect and group news leads"]
+    B --> C{"Ten original events verified?"}
+    C -->|Shortfall| STOP["Report the verified count"]
+    C -->|Yes| D["Save primary and independent evidence, write Hindi narration"]
+    D --> E["Validate the edition and prepare posters and motion clips"]
+    E --> F{"Operator approves the exact script and stories?"}
     F -->|Revise| D
-    F -->|Approve| G[Sarvam segment audio and timing]
-    G --> H[Own presenter / trained MuseTalk lip-sync]
-    H --> I[FFmpeg render and Devanagari captions]
-    I --> J{Automated QA}
-    J -->|Fail| D
-    J -->|Pass / pending human review| K[Review package]
-    K --> L{Actual listening / phone / facts / lip-sync review}
-    L -->|Issues| D
-    L -->|Pass| M[Final reviewable package]
-    M --> N[Separate publication decision; no uploader bundled]
-    C -->|Story shortfall| O[Stop; do not backfill older news]
-    H -->|Missing runtime / failed inference| P[Stop and record integration failure]
+    F -->|Approve| G["Preflight; reuse, import or synthesize matching takes"]
+    G --> H["Create the short MuseTalk clip and measure sync"]
+    H --> I{"Calibration passes and the exact clip is reviewed?"}
+    I -->|Repair and retry| H
+    I -->|Yes| J["Render the 1080 × 1920 master and audit full-length sync"]
+    J --> K{"Automated QA passes?"}
+    K -->|Repair affected inputs| J
+    K -->|Yes| L["Create review package and portrait / cover proofs"]
+    L --> M{"Human listening, phone, lip-sync and fact checks pass?"}
+    M -->|Repair and re-review| J
+    M -->|Yes| N["Refresh the final review package"]
+    N --> O["Separate manual platform review and publication decision"]
