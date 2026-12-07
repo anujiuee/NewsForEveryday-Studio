@@ -1,0 +1,35 @@
+diff --git a/musetalk/models/unet.py b/musetalk/models/unet.py
+index 575e79a..50f3a1d 100755
+--- a/musetalk/models/unet.py
++++ b/musetalk/models/unet.py
+@@ -41,7 +41,7 @@ class UNet():
+             self.device = device
+         else:
+             self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+-        weights = torch.load(model_path) if torch.cuda.is_available() else torch.load(model_path, map_location=self.device)
++        weights = torch.load(model_path, map_location="cpu")  # Avoid duplicate GPU checkpoint storage on 6GB devices.
+         self.model.load_state_dict(weights)
+         if use_float16:
+             self.model = self.model.half()
+diff --git a/musetalk/utils/preprocessing.py b/musetalk/utils/preprocessing.py
+index 978480c..6a727a3 100755
+--- a/musetalk/utils/preprocessing.py
++++ b/musetalk/utils/preprocessing.py
+@@ -13,13 +13,15 @@ import torch
+ from tqdm import tqdm
+ 
+ # initialize the mmpose model
+-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
++# LOCAL PATCH (news project): MUSETALK_PREPROC_DEVICE=cpu keeps DWPose/face detector off the 6GB GPU.
++_pre_dev = os.environ.get("MUSETALK_PREPROC_DEVICE") or ("cuda" if torch.cuda.is_available() else "cpu")
++device = torch.device(_pre_dev)
+ config_file = './musetalk/utils/dwpose/rtmpose-l_8xb32-270e_coco-ubody-wholebody-384x288.py'
+ checkpoint_file = './models/dwpose/dw-ll_ucoco_384.pth'
+ model = init_model(config_file, checkpoint_file, device=device)
+ 
+ # initialize the face detection model
+-device = "cuda" if torch.cuda.is_available() else "cpu"
++device = _pre_dev
+ fa = FaceAlignment(LandmarksType._2D, flip_input=False,device=device)
+ 
+ # maker if the bbox is not sufficient 
